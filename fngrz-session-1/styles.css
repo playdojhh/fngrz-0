@@ -1,0 +1,45 @@
+/* FNGRZ starter styles — deliberately plain.
+   Your job in Session 1 is to change things and see what breaks. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #111;
+  color: #f2ede4;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #333;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  margin: 0;
+}
+
+nav a {
+  color: #f2ede4;
+  margin-left: 1.25rem;
+  text-decoration: none;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+
+.hero h1 { font-size: 2.5rem; line-height: 1.15; }
+
+section { padding: 2rem 0; border-bottom: 1px solid #333; }
+
+figure { margin: 0 0 2rem; }
+figure img { max-width: 100%; height: auto; display: block; }
+figcaption { color: #bbb; margin-top: 0.5rem; }
+
+footer { padding: 1.5rem; color: #888; }
